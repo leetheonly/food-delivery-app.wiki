@@ -1,14 +1,22 @@
-Welcome to the food-delivery-app wiki!
-Introduction:_*_
+
+*Introduction:*
 FoodChap is a user-friendly and efficient food delivery app designed to bring a delightful dining experience right to your doorstep. Whether you're craving your favorite cuisine, exploring new flavors, or simply seeking convenience, FoodChap got you covered. With a vast network of partnered restaurants, seamless ordering, and timely deliveries, we aim to revolutionize the way you satisfy your hunger.
 FoodChap delivery app can solve several problems for both customers and restaurants, making the overall dining experience more convenient and efficient. This eliminates the need to travel to the restaurant, find parking, and wait in long queues. Furthermore, Ordering through a food delivery app saves time, as customers can quickly browse menus, place orders, and make payments in just a few taps. It is especially useful for busy individuals who have limited time for lunch breaks or meal preparation. Even more so, in light of the COVID-19 pandemic, contactless payments through food delivery apps have become essential for maintaining safety and hygiene during transactions.
+
 Key Features:
 Intuitive User Interface: Our app boasts an intuitive and visually appealing interface, making food ordering a breeze for users of all ages. Navigating through the app is smooth, ensuring a hassle-free experience from start to finish.
+
 Extensive Restaurant Selection: FoodChap collaborates with a diverse range of restaurants, from popular chains to local gems. Explore various cuisines, view menus, and discover exciting new eateries right at your fingertips.
+
 Customizable Orders: We understand that everyone has unique preferences. FoodChap allows you to customize your orders with special instructions, ensuring your meal is prepared just the way you like it.
+
 Real-time Order Tracking: Stay informed about the status of your delivery with real-time order tracking. From preparation to dispatch and delivery, you'll always know where your food is.
+
 Secure Payment Options: We prioritize your security. FoodChap provides multiple secure payment options, including credit/debit cards and digital wallets, ensuring a safe and smooth transaction process.
+
 Promotions and Discounts: Enjoy exclusive promotions, discounts, and loyalty rewards as a Foodchap user. We believe in giving back to our loyal customers.
+
 Address Book and Favourites: Save your frequently used addresses and favorite restaurants for quick and convenient reordering.
+
 Customer Support: Our dedicated customer support team is available 24/7 to assist you with any queries, concerns, or feedback, ensuring a delightful and stress-free experience.
 
